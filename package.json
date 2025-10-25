@@ -1,15 +1,23 @@
 {
-  "name": "backend",
+  "name": "basic_backend",
   "version": "1.0.0",
   "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/mmislam1/Basic-Backend#readme",
+  "bugs": {
+    "url": "https://github.com/mmislam1/Basic-Backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mmislam1/Basic-Backend.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
     "bcryptjs": "^3.0.2",
     "cors": "^2.8.5",
