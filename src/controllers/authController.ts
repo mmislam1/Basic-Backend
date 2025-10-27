@@ -33,7 +33,8 @@ export const register = async (req: Request, res: Response) => {
 export const login = async (req: Request, res: Response) => {
   const { email, password } = req.body;
   const user = users.find(u => u.email === email);
-  if (!user) return res.status(401).json({ message: "Invalid credentials" });
+  if (!user) {console.log(req.body)
+    return res.status(401).json({ message: "Invalid credentials" });}
 
   const isMatch = await bcrypt.compare(password, user.password);
   if (!isMatch) return res.status(401).json({ message: "Invalid credentials" });
